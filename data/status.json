@@ -1,7 +1,7 @@
 {
   "generated_utc": "2026-12-05T01:04:53.002027+00:00",
   "source_run_id": "20261204T234504895183Z",
-  "forecast_rows": 745,
+  "forecast_rows": 740,
   "certified_picks": 0,
   "refresh_mode": "AUTOMATIC_PRIVATE_WORKER"
 }
