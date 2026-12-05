@@ -1,20 +1,20 @@
 {
-  "built_utc": "2026-12-05T01:54:51.013605+00:00",
+  "built_utc": "2026-12-05T02:04:50.924522+00:00",
   "source_run_utc": "2026-12-05T01:04:53.002027+00:00",
   "source_run_id": "20261204T234504895183Z",
-  "model_age_minutes": 49.966859633333335,
-  "odds_captured_utc": "2026-12-05T01:54:51.722895+00:00",
-  "quote_rows": 134,
-  "matched_forecasts": 43,
-  "team_total_contexts": 43,
+  "model_age_minutes": 59.96537491666666,
+  "odds_captured_utc": "2026-12-05T02:04:51.587612+00:00",
+  "quote_rows": 152,
+  "matched_forecasts": 49,
+  "team_total_contexts": 49,
   "prior_assisted_contexts": 0,
-  "team_total_quote_rows": 324,
+  "team_total_quote_rows": 368,
   "exclusions": {
-    "no_unique_forecast_match": 84
+    "no_unique_forecast_match": 77
   },
   "source_usage": {
-    "requests": 44,
-    "credits": 45
+    "requests": 50,
+    "credits": 51
   },
   "publication": {
     "status": "READY"
