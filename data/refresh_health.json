@@ -1,9 +1,9 @@
 {
-  "built_utc": "2026-12-09T19:54:52.697053+00:00",
+  "built_utc": "2026-12-09T20:04:52.691628+00:00",
   "source_run_utc": "2026-12-05T03:48:57.788198+00:00",
   "source_run_id": "20261205T024503657389Z",
-  "model_age_minutes": 6725.915147583333,
-  "odds_captured_utc": "2026-12-09T19:54:53.389545+00:00",
+  "model_age_minutes": 6735.915057166667,
+  "odds_captured_utc": "2026-12-09T20:04:53.464171+00:00",
   "quote_rows": 0,
   "matched_forecasts": 0,
   "team_total_contexts": 0,
