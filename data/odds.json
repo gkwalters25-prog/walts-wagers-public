@@ -1,5 +1,5 @@
 {
-  "published_utc": "2026-12-10T00:05:01.243676+00:00",
+  "published_utc": "2026-12-10T00:14:51.041160+00:00",
   "quote_timestamps_preserved": true,
   "rows": [
     {
@@ -14,8 +14,8 @@
       "odds": -720.0,
       "opposite_odds": 520.0,
       "probability": 0.9035881849016297,
-      "quote_updated_utc": "2026-12-10T00:04:23Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:03Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:19.314544+00:00"
     },
     {
@@ -30,8 +30,8 @@
       "odds": 520.0,
       "opposite_odds": -720.0,
       "probability": 0.09641181509837027,
-      "quote_updated_utc": "2026-12-10T00:04:23Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:03Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:19.314544+00:00"
     },
     {
@@ -46,8 +46,8 @@
       "odds": -750.0,
       "opposite_odds": 553.0,
       "probability": 0.9035881849016297,
-      "quote_updated_utc": "2026-12-10T00:04:24Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:02Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:19.314544+00:00"
     },
     {
@@ -62,8 +62,8 @@
       "odds": 553.0,
       "opposite_odds": -750.0,
       "probability": 0.09641181509837027,
-      "quote_updated_utc": "2026-12-10T00:04:24Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:02Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:19.314544+00:00"
     },
     {
@@ -78,8 +78,8 @@
       "odds": -327.0,
       "opposite_odds": 262.0,
       "probability": 0.8013253706878462,
-      "quote_updated_utc": "2026-12-10T00:04:24Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:02Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:18.459056+00:00"
     },
     {
@@ -94,8 +94,8 @@
       "odds": 262.0,
       "opposite_odds": -327.0,
       "probability": 0.19867462931215385,
-      "quote_updated_utc": "2026-12-10T00:04:24Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:02Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:18.459056+00:00"
     },
     {
@@ -110,8 +110,8 @@
       "odds": -300.0,
       "opposite_odds": 240.0,
       "probability": 0.8013253706878462,
-      "quote_updated_utc": "2026-12-10T00:04:23Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:03Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:18.459056+00:00"
     },
     {
@@ -126,8 +126,8 @@
       "odds": 240.0,
       "opposite_odds": -300.0,
       "probability": 0.19867462931215385,
-      "quote_updated_utc": "2026-12-10T00:04:23Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:03Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:18.459056+00:00"
     },
     {
@@ -142,8 +142,8 @@
       "odds": -6400.0,
       "opposite_odds": 2500.0,
       "probability": 0.9725517356898508,
-      "quote_updated_utc": "2026-12-10T00:04:24Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:02Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:23.402883+00:00"
     },
     {
@@ -158,8 +158,8 @@
       "odds": 2500.0,
       "opposite_odds": -6400.0,
       "probability": 0.02744826431014924,
-      "quote_updated_utc": "2026-12-10T00:04:24Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:02Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:23.402883+00:00"
     },
     {
@@ -174,8 +174,8 @@
       "odds": -10000.0,
       "opposite_odds": 2200.0,
       "probability": 0.9725517356898508,
-      "quote_updated_utc": "2026-12-10T00:04:23Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:03Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:23.402883+00:00"
     },
     {
@@ -190,8 +190,8 @@
       "odds": 2200.0,
       "opposite_odds": -10000.0,
       "probability": 0.02744826431014924,
-      "quote_updated_utc": "2026-12-10T00:04:23Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:03Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:23.402883+00:00"
     },
     {
@@ -206,8 +206,8 @@
       "odds": 142.0,
       "opposite_odds": -172.0,
       "probability": 0.4416614922344853,
-      "quote_updated_utc": "2026-12-10T00:04:23Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:03Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:24.240936+00:00"
     },
     {
@@ -222,8 +222,8 @@
       "odds": -172.0,
       "opposite_odds": 142.0,
       "probability": 0.5583385077655147,
-      "quote_updated_utc": "2026-12-10T00:04:23Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:03Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:24.240936+00:00"
     },
     {
@@ -238,8 +238,8 @@
       "odds": 148.0,
       "opposite_odds": -180.0,
       "probability": 0.4416614922344853,
-      "quote_updated_utc": "2026-12-10T00:04:24Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:02Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:24.240936+00:00"
     },
     {
@@ -254,8 +254,8 @@
       "odds": -180.0,
       "opposite_odds": 148.0,
       "probability": 0.5583385077655147,
-      "quote_updated_utc": "2026-12-10T00:04:24Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:02Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:24.240936+00:00"
     },
     {
@@ -270,8 +270,8 @@
       "odds": -1450.0,
       "opposite_odds": 860.0,
       "probability": 0.914884876867686,
-      "quote_updated_utc": "2026-12-10T00:04:23Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:03Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:28.707687+00:00"
     },
     {
@@ -286,8 +286,8 @@
       "odds": 860.0,
       "opposite_odds": -1450.0,
       "probability": 0.08511512313231395,
-      "quote_updated_utc": "2026-12-10T00:04:23Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:03Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:28.707687+00:00"
     },
     {
@@ -302,8 +302,8 @@
       "odds": -1420.0,
       "opposite_odds": 930.0,
       "probability": 0.914884876867686,
-      "quote_updated_utc": "2026-12-10T00:04:24Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:02Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:28.707687+00:00"
     },
     {
@@ -318,8 +318,8 @@
       "odds": 930.0,
       "opposite_odds": -1420.0,
       "probability": 0.08511512313231395,
-      "quote_updated_utc": "2026-12-10T00:04:24Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:02Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:28.707687+00:00"
     },
     {
@@ -331,11 +331,11 @@
       "selection_side": "home",
       "game_start_utc": "2026-12-10T03:00Z",
       "sportsbook": "FanDuel",
-      "odds": -215.0,
-      "opposite_odds": 180.0,
+      "odds": -220.0,
+      "opposite_odds": 184.0,
       "probability": 0.6179812786107268,
-      "quote_updated_utc": "2026-12-10T00:04:23Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:03Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:30.369719+00:00"
     },
     {
@@ -347,11 +347,11 @@
       "selection_side": "away",
       "game_start_utc": "2026-12-10T03:00Z",
       "sportsbook": "FanDuel",
-      "odds": 180.0,
-      "opposite_odds": -215.0,
+      "odds": 184.0,
+      "opposite_odds": -220.0,
       "probability": 0.3820187213892732,
-      "quote_updated_utc": "2026-12-10T00:04:23Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:03Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:30.369719+00:00"
     },
     {
@@ -366,8 +366,8 @@
       "odds": -229.0,
       "opposite_odds": 187.0,
       "probability": 0.6179812786107268,
-      "quote_updated_utc": "2026-12-10T00:04:24Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:02Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:30.369719+00:00"
     },
     {
@@ -382,8 +382,8 @@
       "odds": 187.0,
       "opposite_odds": -229.0,
       "probability": 0.3820187213892732,
-      "quote_updated_utc": "2026-12-10T00:04:24Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:02Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:30.369719+00:00"
     },
     {
@@ -398,8 +398,8 @@
       "odds": -950.0,
       "opposite_odds": 670.0,
       "probability": 0.7790060895260941,
-      "quote_updated_utc": "2026-12-10T00:04:24Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:02Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:32.293120+00:00"
     },
     {
@@ -414,8 +414,8 @@
       "odds": 670.0,
       "opposite_odds": -950.0,
       "probability": 0.22099391047390593,
-      "quote_updated_utc": "2026-12-10T00:04:24Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:02Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:32.293120+00:00"
     },
     {
@@ -430,8 +430,8 @@
       "odds": -2500.0,
       "opposite_odds": 1100.0,
       "probability": 0.9429047520222418,
-      "quote_updated_utc": "2026-12-10T00:04:23Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:03Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:31.446946+00:00"
     },
     {
@@ -446,8 +446,8 @@
       "odds": 1100.0,
       "opposite_odds": -2500.0,
       "probability": 0.05709524797775822,
-      "quote_updated_utc": "2026-12-10T00:04:23Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:03Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:31.446946+00:00"
     },
     {
@@ -462,8 +462,8 @@
       "odds": -2100.0,
       "opposite_odds": 1220.0,
       "probability": 0.9429047520222418,
-      "quote_updated_utc": "2026-12-10T00:04:24Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:02Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:31.446946+00:00"
     },
     {
@@ -478,8 +478,8 @@
       "odds": 1220.0,
       "opposite_odds": -2100.0,
       "probability": 0.05709524797775822,
-      "quote_updated_utc": "2026-12-10T00:04:24Z",
-      "quote_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+      "quote_updated_utc": "2026-12-10T00:14:02Z",
+      "quote_captured_utc": "2026-12-10T00:14:51.812406+00:00",
       "prediction_timestamp": "2026-12-09T21:51:31.446946+00:00"
     }
   ],

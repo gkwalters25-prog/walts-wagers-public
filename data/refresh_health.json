@@ -1,16 +1,16 @@
 {
-  "built_utc": "2026-12-10T00:05:01.243676+00:00",
+  "built_utc": "2026-12-10T00:14:51.041160+00:00",
   "source_run_utc": "2026-12-09T22:58:49.836414+00:00",
   "source_run_id": "20261209T214503304639Z",
-  "model_age_minutes": 66.19012103333334,
-  "odds_captured_utc": "2026-12-10T00:05:06.427218+00:00",
+  "model_age_minutes": 76.0200791,
+  "odds_captured_utc": "2026-12-10T00:14:51.812406+00:00",
   "quote_rows": 30,
   "matched_forecasts": 11,
   "team_total_contexts": 11,
   "prior_assisted_contexts": 0,
   "team_total_quote_rows": 140,
   "exclusions": {
-    "no_unique_forecast_match": 34
+    "no_unique_forecast_match": 39
   },
   "source_usage": {
     "requests": 12,
