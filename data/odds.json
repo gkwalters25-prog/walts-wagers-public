@@ -1,71 +1,7 @@
 {
-  "published_utc": "2026-12-10T01:54:51.110731+00:00",
+  "published_utc": "2026-12-10T02:04:51.263038+00:00",
   "quote_timestamps_preserved": true,
   "rows": [
-    {
-      "event_id": "401909558",
-      "market": "h2h",
-      "home_team": "Boston College Eagles",
-      "away_team": "Northeastern Huskies",
-      "selection": "Boston College Eagles",
-      "selection_side": "home",
-      "game_start_utc": "2026-12-10T02:00Z",
-      "sportsbook": "FanDuel",
-      "odds": -1700.0,
-      "opposite_odds": 920.0,
-      "probability": 0.914884876867686,
-      "quote_updated_utc": "2026-12-10T01:54:43Z",
-      "quote_captured_utc": "2026-12-10T01:54:51.717915+00:00",
-      "prediction_timestamp": "2026-12-09T23:50:52.504326+00:00"
-    },
-    {
-      "event_id": "401909558",
-      "market": "h2h",
-      "home_team": "Boston College Eagles",
-      "away_team": "Northeastern Huskies",
-      "selection": "Northeastern Huskies",
-      "selection_side": "away",
-      "game_start_utc": "2026-12-10T02:00Z",
-      "sportsbook": "FanDuel",
-      "odds": 920.0,
-      "opposite_odds": -1700.0,
-      "probability": 0.08511512313231395,
-      "quote_updated_utc": "2026-12-10T01:54:43Z",
-      "quote_captured_utc": "2026-12-10T01:54:51.717915+00:00",
-      "prediction_timestamp": "2026-12-09T23:50:52.504326+00:00"
-    },
-    {
-      "event_id": "401909558",
-      "market": "h2h",
-      "home_team": "Boston College Eagles",
-      "away_team": "Northeastern Huskies",
-      "selection": "Boston College Eagles",
-      "selection_side": "home",
-      "game_start_utc": "2026-12-10T02:00Z",
-      "sportsbook": "DraftKings",
-      "odds": -1420.0,
-      "opposite_odds": 930.0,
-      "probability": 0.914884876867686,
-      "quote_updated_utc": "2026-12-10T01:54:40Z",
-      "quote_captured_utc": "2026-12-10T01:54:51.717915+00:00",
-      "prediction_timestamp": "2026-12-09T23:50:52.504326+00:00"
-    },
-    {
-      "event_id": "401909558",
-      "market": "h2h",
-      "home_team": "Boston College Eagles",
-      "away_team": "Northeastern Huskies",
-      "selection": "Northeastern Huskies",
-      "selection_side": "away",
-      "game_start_utc": "2026-12-10T02:00Z",
-      "sportsbook": "DraftKings",
-      "odds": 930.0,
-      "opposite_odds": -1420.0,
-      "probability": 0.08511512313231395,
-      "quote_updated_utc": "2026-12-10T01:54:40Z",
-      "quote_captured_utc": "2026-12-10T01:54:51.717915+00:00",
-      "prediction_timestamp": "2026-12-09T23:50:52.504326+00:00"
-    },
     {
       "event_id": "401921743",
       "market": "h2h",
@@ -78,8 +14,8 @@
       "odds": -200.0,
       "opposite_odds": 164.0,
       "probability": 0.6179812786107268,
-      "quote_updated_utc": "2026-12-10T01:54:43Z",
-      "quote_captured_utc": "2026-12-10T01:54:51.717915+00:00",
+      "quote_updated_utc": "2026-12-10T02:04:32Z",
+      "quote_captured_utc": "2026-12-10T02:04:51.948146+00:00",
       "prediction_timestamp": "2026-12-09T23:50:54.209781+00:00"
     },
     {
@@ -94,8 +30,8 @@
       "odds": 164.0,
       "opposite_odds": -200.0,
       "probability": 0.3820187213892732,
-      "quote_updated_utc": "2026-12-10T01:54:43Z",
-      "quote_captured_utc": "2026-12-10T01:54:51.717915+00:00",
+      "quote_updated_utc": "2026-12-10T02:04:32Z",
+      "quote_captured_utc": "2026-12-10T02:04:51.948146+00:00",
       "prediction_timestamp": "2026-12-09T23:50:54.209781+00:00"
     },
     {
@@ -107,11 +43,11 @@
       "selection_side": "home",
       "game_start_utc": "2026-12-10T03:00Z",
       "sportsbook": "DraftKings",
-      "odds": -222.0,
-      "opposite_odds": 181.0,
+      "odds": -206.0,
+      "opposite_odds": 169.0,
       "probability": 0.6179812786107268,
-      "quote_updated_utc": "2026-12-10T01:54:40Z",
-      "quote_captured_utc": "2026-12-10T01:54:51.717915+00:00",
+      "quote_updated_utc": "2026-12-10T02:04:32Z",
+      "quote_captured_utc": "2026-12-10T02:04:51.948146+00:00",
       "prediction_timestamp": "2026-12-09T23:50:54.209781+00:00"
     },
     {
@@ -123,11 +59,11 @@
       "selection_side": "away",
       "game_start_utc": "2026-12-10T03:00Z",
       "sportsbook": "DraftKings",
-      "odds": 181.0,
-      "opposite_odds": -222.0,
+      "odds": 169.0,
+      "opposite_odds": -206.0,
       "probability": 0.3820187213892732,
-      "quote_updated_utc": "2026-12-10T01:54:40Z",
-      "quote_captured_utc": "2026-12-10T01:54:51.717915+00:00",
+      "quote_updated_utc": "2026-12-10T02:04:32Z",
+      "quote_captured_utc": "2026-12-10T02:04:51.948146+00:00",
       "prediction_timestamp": "2026-12-09T23:50:54.209781+00:00"
     },
     {
@@ -142,8 +78,8 @@
       "odds": -1200.0,
       "opposite_odds": 760.0,
       "probability": 0.7790060895260941,
-      "quote_updated_utc": "2026-12-10T01:54:43Z",
-      "quote_captured_utc": "2026-12-10T01:54:51.717915+00:00",
+      "quote_updated_utc": "2026-12-10T02:04:32Z",
+      "quote_captured_utc": "2026-12-10T02:04:51.948146+00:00",
       "prediction_timestamp": "2026-12-09T23:50:56.142360+00:00"
     },
     {
@@ -158,8 +94,8 @@
       "odds": 760.0,
       "opposite_odds": -1200.0,
       "probability": 0.22099391047390593,
-      "quote_updated_utc": "2026-12-10T01:54:43Z",
-      "quote_captured_utc": "2026-12-10T01:54:51.717915+00:00",
+      "quote_updated_utc": "2026-12-10T02:04:32Z",
+      "quote_captured_utc": "2026-12-10T02:04:51.948146+00:00",
       "prediction_timestamp": "2026-12-09T23:50:56.142360+00:00"
     },
     {
@@ -174,8 +110,8 @@
       "odds": -950.0,
       "opposite_odds": 670.0,
       "probability": 0.7790060895260941,
-      "quote_updated_utc": "2026-12-10T01:54:40Z",
-      "quote_captured_utc": "2026-12-10T01:54:51.717915+00:00",
+      "quote_updated_utc": "2026-12-10T02:04:32Z",
+      "quote_captured_utc": "2026-12-10T02:04:51.948146+00:00",
       "prediction_timestamp": "2026-12-09T23:50:56.142360+00:00"
     },
     {
@@ -190,8 +126,8 @@
       "odds": 670.0,
       "opposite_odds": -950.0,
       "probability": 0.22099391047390593,
-      "quote_updated_utc": "2026-12-10T01:54:40Z",
-      "quote_captured_utc": "2026-12-10T01:54:51.717915+00:00",
+      "quote_updated_utc": "2026-12-10T02:04:32Z",
+      "quote_captured_utc": "2026-12-10T02:04:51.948146+00:00",
       "prediction_timestamp": "2026-12-09T23:50:56.142360+00:00"
     },
     {
@@ -206,8 +142,8 @@
       "odds": -2500.0,
       "opposite_odds": 1100.0,
       "probability": 0.9429047520222418,
-      "quote_updated_utc": "2026-12-10T01:54:43Z",
-      "quote_captured_utc": "2026-12-10T01:54:51.717915+00:00",
+      "quote_updated_utc": "2026-12-10T02:04:32Z",
+      "quote_captured_utc": "2026-12-10T02:04:51.948146+00:00",
       "prediction_timestamp": "2026-12-09T23:50:55.298341+00:00"
     },
     {
@@ -222,8 +158,8 @@
       "odds": 1100.0,
       "opposite_odds": -2500.0,
       "probability": 0.05709524797775822,
-      "quote_updated_utc": "2026-12-10T01:54:43Z",
-      "quote_captured_utc": "2026-12-10T01:54:51.717915+00:00",
+      "quote_updated_utc": "2026-12-10T02:04:32Z",
+      "quote_captured_utc": "2026-12-10T02:04:51.948146+00:00",
       "prediction_timestamp": "2026-12-09T23:50:55.298341+00:00"
     },
     {
@@ -238,8 +174,8 @@
       "odds": -2100.0,
       "opposite_odds": 1220.0,
       "probability": 0.9429047520222418,
-      "quote_updated_utc": "2026-12-10T01:54:40Z",
-      "quote_captured_utc": "2026-12-10T01:54:51.717915+00:00",
+      "quote_updated_utc": "2026-12-10T02:04:32Z",
+      "quote_captured_utc": "2026-12-10T02:04:51.948146+00:00",
       "prediction_timestamp": "2026-12-09T23:50:55.298341+00:00"
     },
     {
@@ -254,8 +190,8 @@
       "odds": 1220.0,
       "opposite_odds": -2100.0,
       "probability": 0.05709524797775822,
-      "quote_updated_utc": "2026-12-10T01:54:40Z",
-      "quote_captured_utc": "2026-12-10T01:54:51.717915+00:00",
+      "quote_updated_utc": "2026-12-10T02:04:32Z",
+      "quote_captured_utc": "2026-12-10T02:04:51.948146+00:00",
       "prediction_timestamp": "2026-12-09T23:50:55.298341+00:00"
     }
   ],
